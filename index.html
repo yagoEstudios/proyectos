@@ -484,7 +484,7 @@
     const repo = card.querySelector('.btn-repo');
     if (!repo) return;
     card.addEventListener('click', e => {
-      if (!e.target.closest('a')) window.open(repo.href, '_blank');
+      if (!e.target.closest('a, button')) window.open(repo.href, '_blank');
     });
   });
 </script>
